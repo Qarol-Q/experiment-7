@@ -178,8 +178,9 @@ plt.savefig("res/resnet18_loss_acc_comparison.png")
 
 ### 1. 模型结构打印结果分析
 
-![模型结构摘要](.png)
-![模型结构摘要](17b7852a9a0d6338f71228dc8c47e.png)
+![模型结构摘要1](fd4f2f2ed2f137bfcc670df2b8ec3b04.png)
+
+![模型结构摘要2](17b7852a9a0d6338f71228dc8c47e25c.png)
 
 从 `summary` 输出可以看到：
 
@@ -216,7 +217,7 @@ Epoch [9/10]  TrainLoss: 0.0401  TestLoss: 0.2970  Acc: 0.9195
 Epoch [10/10] TrainLoss: 0.0335  TestLoss: 0.2985  Acc: 0.9265
 ```
 
-**【图片放置位置 2：在此处插入 `res/resnet18_loss_acc.png`，即 Test Loss Curve 与 Test Accuracy Curve 双联图】**
+![训练损失与准确率曲线](resnet18_loss_acc.png)
 
 分析：
 
@@ -230,7 +231,7 @@ Epoch [10/10] TrainLoss: 0.0335  TestLoss: 0.2985  Acc: 0.9265
 
 ### 3. 混淆矩阵分析
 
-**【图片放置位置 3：在此处插入 `res/resnet18_confusion_matrix.png`】**
+![混淆矩阵](resnet18_confusion_matrix.png)
 
 从混淆矩阵（类别：T-shirt/top、Trouser、Pullover、Dress、Coat、Sandal、Shirt、Sneaker、Bag、Ankle boot）可以看到：
 
@@ -279,7 +280,7 @@ Epoch [9/10]  TrainLoss: 0.0385  TestLoss: 0.3830  Acc: 0.9060
 Epoch [10/10] TrainLoss: 0.0336  TestLoss: 0.3026  Acc: 0.9170
 ```
 
-**【图片放置位置 4：在此处插入 `res/resnet18_loss_acc_comparison.png`，即 Test Loss Curve Comparison 与 Test Accuracy Curve Comparison 对比图】**
+![迁移学习对比曲线](resnet18_loss_acc_comparison.png)
 
 分析：
 
