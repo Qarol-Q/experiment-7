@@ -178,7 +178,8 @@ plt.savefig("res/resnet18_loss_acc_comparison.png")
 
 ### 1. 模型结构打印结果分析
 
-**【图片放置位置 1：在此处插入模型结构摘要截图，包含 Conv2d-1 ~ Linear-68 以及 Total params: 11,181,642 部分】**
+![模型结构摘要](.png)
+![模型结构摘要](17b7852a9a0d6338f71228dc8c47e.png)
 
 从 `summary` 输出可以看到：
 
